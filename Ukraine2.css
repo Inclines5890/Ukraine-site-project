@@ -1,0 +1,737 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root{
+
+    /*CUSTOM PROPERTIES*/
+    /*colors - hsl values*/
+     --clr-white: 0 0% 100%;
+     --clr-dark: 230 35% 7%;
+     --clr-light: 231 77% 90%;
+     --clr-yellow: 50.12 100% 50%;
+
+
+
+       /* font-sizes - DEFAULTS */
+
+    /*biggest 9.375, smallest 5, middle value - preferred value as long as inbetween bounds*/
+    --fs-900: clamp(5rem, 8vw + 1rem, 9.375rem);
+    --fs-800: 6.25rem;
+   
+    --fs-600: 2rem;
+    --fs-400: 1.125rem;
+    --fs-200: 0.875rem;
+
+
+    /*homepage */
+    --fs-500: 1.75rem;
+    --fs-700: 3.5rem;
+    --fs-300: 1rem;
+
+    --fp-700: 3.5rem;
+    --fp-600: 2rem;
+    --fp-500: 1rem;
+    --fp-100: 1rem;
+    --fp-50: 0.75rem;
+    
+    /* font-families */
+    --ff-serif: "Bellefair", serif;
+    --ff-sans-cond: "Barlow Condensed", sans-serif;
+    --ff-jetBrains: "JetBrains Mono", sans-serif;
+}
+
+/*media queries for fonts */
+
+/*homepage media queries for fonts with breakpoints, KEEP these consistent please*/
+@media(max-width:1044px){
+    :root{
+        /*1.75rem*/
+        --fs-500: 1.50rem;
+        --fs-700: 3rem;
+        --fs-300: 0.80rem;
+    }
+}
+
+/*floodpage media queries for fonts with breakpoint, KEEP these consistent*/
+@media(max-width:973px){
+    :root{
+        --fp-600: 1.75rem;
+        --fp-100: 0.85rem;
+    }
+}
+
+
+
+
+
+/*FLOOD intro font-size media query + flood paragraph font-size media queries*/
+
+
+/* Reset margins */
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+figure,
+picture {
+    margin: 0; 
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    font-weight: 400;
+}
+
+button{
+    font-family: inherit;
+}
+
+/* set up the body */
+body {
+    font-family: var(--ff-jetBrains);
+    font-size: var(--fs-400);
+    color: hsl( var(--clr-white) );
+    background-color: hsl( var(--clr-dark) );
+    line-height: 1.5;
+    /*want our body taking up the entire page height, this will make our second grid large enouph to fill the entire screen*/
+    min-height: 100vh;
+    /*GRID ONE*/
+    display: grid;
+    /*defining two children row height (navigation and content)*/
+    grid-template-rows: min-content 1fr;
+    background-image: url(assets/sunflowers.jpg);
+    /*cover entire body and resize image to smallest size to do this*/
+    background-size: cover;
+    background-attachment: fixed;
+    overflow-x: hidden;
+
+    scrollbar-color: hsl( 50.12 100% 50%);
+    
+}
+
+body.flood-body{
+    background-blend-mode:luminosity;
+}
+
+img{
+    max-width: 100%;
+    display:block;
+}
+
+.footer{
+    background-image: url(./assets/sunflowers.jpg);
+    background-position: 25% 50%;
+    background-size: cover;
+}
+
+/*colors*/
+
+.bg-dark { background-color: hsl( var(--clr-dark) );}
+.bg-accent { background-color: hsl( var(--clr-light) );}
+.bg-white { background-color: hsl( var(--clr-white) );}
+.bg-clear{background: none;}
+
+.text-dark { color: hsl( var(--clr-dark) );}
+.text-accent { color: hsl( var(--clr-light) );}
+.text-white { color: hsl( var(--clr-white) );}
+
+/*typography*/
+
+.ff-serif { font-family: var(--ff-serif); } 
+.ff-sans-cond { font-family: var(--ff-sans-cond); } 
+.ff-sans-normal { font-family: var(--ff-sans-normal); } 
+
+.letter-spacing-1 { letter-spacing: 4.75px; } 
+.letter-spacing-2 { letter-spacing: 2.7px; } 
+.letter-spacing-3 { letter-spacing: 2.35px; } 
+
+.uppercase { text-transform: uppercase; }
+
+/*different font size classes with values*/
+.fs-900 { font-size: var(--fs-900); }
+.fs-800 { font-size: var(--fs-800); }
+.fs-700 { font-size: var(--fs-700); }
+.fs-600 { font-size: var(--fs-600); }
+.fs-500 { font-size: var(--fs-500); }
+.fs-400 { font-size: var(--fs-400); }
+.fs-300 { font-size: var(--fs-300); }
+.fs-200 { font-size: var(--fs-200); }
+.fs-100 { font-size: var(--fs-100); }
+
+.fp-600{font-size:var(--fp-600)}
+.fp-100{font-size:var(--fp-100)}
+.fp-50{font-size:var(--fp-50)}
+
+.fs-900,
+.fs-800,
+.fs-700,
+.fs-600 {
+    line-height: 1.1;
+}
+
+/*header 1 decoration*/
+.numbered-title {
+    font-size: var(--fs-600);
+    text-transform: uppercase;
+    letter-spacing: 4.72px; 
+}
+
+.numbered-title span {
+    margin-right: .5em;
+    font-weight: 700;
+    color: hsl( var(--clr-white) / .25);
+}
+
+.gridShrink{
+    grid-template-rows: 1fr 1fr;
+}
+
+/*header color for h1s*/
+.page-header{
+    color:hsl( 50.12 100% 50%)
+}
+
+
+@supports (backdrop-filter: blur(1.5rem)){
+    p{
+        background: hsl( var(--clr-white) / 0..05);
+        backdrop-filter: blur(1.5rem);
+    }
+}
+
+
+
+/*general*/
+.flex {
+    display: flex;
+    gap: var(--gap, 1rem);
+}
+
+.flex-column{
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.primary-header{
+    justify-content: space-between;
+    align-items: center;
+    /*look more into */
+    overflow-x:hidden;
+}
+
+/*adds spacing for grid items -> MAY NOT NEED THIS MESSING UP ALIGNMENT*/
+/*
+.flow > *:where(:not(:first-child)) {
+    margin-top: var(--flow-space, 1rem);
+}
+*/
+
+
+.footer-ancor{
+    text-decoration: none;
+    color: hsl( var(--clr-yellow))
+    
+}
+.logo{
+    height: 48px;
+    min-width: 68px;
+}
+
+.container {
+    padding-inline: 2em;
+    margin-inline: auto;
+    max-width: 80rem;
+}
+
+
+.sr-only {
+  position: absolute; 
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px; 
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap; /* added line */
+  border: 0;
+}
+
+
+
+
+.grid-container *{
+    /*enouph space for 50 zero characters with the current font settings*/
+    /*max-width: 50ch;*/
+    border: 2px solid hotpink;
+}
+
+/*FLOOD LAYOUT -------------------------------------------------------------------------*/
+
+
+/*home page css-----------------------------------------------------------*/
+/*initial layout large screen*/
+/*grid container elements*/
+.home-info-card{
+    justify-content: space-between;
+    height: 100%;
+    display: flex;
+    grid-column: 2 / 3;
+    flex-direction: column;
+}
+
+.home-info-card-coatofarms{
+    align-self: center;
+    max-width: 20%;
+}
+
+.homepage-side-image{
+    grid-column: 3 / 4;
+}
+
+.homepage-image{
+    max-width: 50%;
+    grid-column: 2 / 4;
+    grid-row:2/3;
+}
+
+.d-block{
+    display:block;
+    justify-self:center;
+}
+/*homepage grid column specs/layout for large screens -> initial render*/
+.homePage_article{
+    grid-column: 2/4;
+}
+
+/*ukraine coat of arms symbol*/
+.homePage_symbol{
+    grid-column: 2/3;
+    grid-row:2/3;
+    align-self:end;
+    max-width:50%;
+}
+
+/*medium screen shift*/
+@media(max-width:866px){
+    .home-info-card{
+    grid-column: 2 / 4;
+}
+
+.home-info-card-coatofarms{
+    max-width:10%;
+}
+
+.homepage-side-image{
+    grid-row:2/3;
+}
+
+.homepage-image{
+    max-width: 100%;
+    grid-column: 2 / 3;
+    grid-row:2/3;
+}
+}
+
+/*small screen ->revert to one column*/
+@media(max-width:35em){
+    .homepage-side-image{
+        grid-column:1/2;
+    }
+    .homepage-image{
+        grid-column:1/2;
+        grid-row: 3/4;
+    }
+    .home-info-card{
+        grid-column: 1/2;
+    }
+    .home-info-card-coatofarms{
+        max-width:20%;
+    }
+}
+
+
+/*--------------------------homepage--------------------------------------------*/
+
+/*general class layouts for elements using the .grid-container class*/
+.general-gridImg-right{
+    grid-column: 3 / 4;
+}
+
+.general-gridImg-left{
+    grid-column: 2 / 3;
+}
+
+.general-gridSpan{
+    grid-column:2/4;
+}
+
+.general-justify-top{
+    align-self:start;
+}
+
+/*-------------------------floodpage media queries/grid specs for sections ------------------------------*/
+
+
+/*flood page intro --------------------------------------------------------- */
+.grid-wrapper{
+    height: 100%;
+    grid-row: 2 / 3;
+    grid-column: 2 / 3;
+}
+
+.flexbox-inner-wrapper{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.tab-list{
+    grid-column: 3 / 4;
+
+}
+
+.numbered-title{
+    grid-column: 2 / 3;
+    justify-self: left;
+}
+
+.floodImg{
+    grid-column: 3 / 4;
+}
+
+
+
+/*soviet stockpile intro(soviet flag)---------------------------------*/
+.fp-stocks-header{
+    grid-column: 2 / 4;
+}
+
+.fp-stocks-img{
+    grid-row: 2 / 3;
+    grid-column: 3 / 4;
+}
+
+.fp-stocks-card{
+    grid-column: 2 / 3;
+}
+
+/*soviet stockpile images and elements-------------------------*/
+
+
+.side-image{
+    grid-column: 2 / 3;
+}
+
+.type1-footer{
+    grid-column: 2 / 4;
+}
+
+
+
+/*western shipments (full screeen dd rifle)----------------------------------*/
+/*let grid algorithm lay these out for some of the elements*/
+.page-header{
+    justify-self: left;
+}
+
+.intro-paragraph{
+    grid-column:2/3;
+}
+
+
+
+/*western arms intro -----------------------------------------------------------*/
+
+
+
+
+/*----------------------------------floodpage media queries-------------------------*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*fallback - general grid container for small screens*/
+.grid-container {
+    text-align:center;
+    display: grid;
+    border: 2px solid limegreen;
+    padding-inline: 1rem;
+    padding-bottom: 4rem;
+    place-items:center;
+
+    /*keep contents of body element from overflowing from body container*/
+    overflow-x: hidden;
+    row-gap: 1rem;
+    
+    /*justify-items: center, align-items center*/
+  
+}
+
+/*clear background for grid container elements
+.grid-container *:not(img) {
+    
+        background: hsl(var(--clr-white) / 0. .05);
+        backdrop-filter: blur(1.5rem);
+    
+}
+
+*/
+/*Large screen - general grid container for large screens */
+@media (min-width: 35em) {
+   
+.grid-container {
+    text-align: left;
+    column-gap: var(--container-gap, 2rem);
+    grid-template-columns: minmax(1rem, 1fr) repeat(2, minmax(0, 30rem)) minmax(1rem, 1fr);
+    grid-template-rows: min-content min-content;
+    row-gap: 1rem;
+}
+    
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*components*/
+
+
+.primary-navigation {
+
+    /*MEDIUM SCREEN SIZE VALUE CHANGE*/
+    --gap: clamp(1.5rem, 5vw, 3.5rem);
+    --underline-gap: 2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: hsl( var(--clr-dark) / 0.95);
+}
+
+/*navigation hamburger out of dom until media query */
+.mobile-nav-toggle{
+    display:none;
+}
+
+@supports (backdrop-filter: blur(1.5rem)){
+    .primary-navigation{
+        background: hsl( var(--clr-white) / 0..05);
+        backdrop-filter: blur(1.5rem);
+    }
+}
+
+
+/*MEDIA QUERIES MEDIA QUERIES MEDIA QUERIES*/
+/*media query for the nav, hide the navigation and display the hamburger button
+ <= 35rem equal to or narrower than 35rem we utilize hamburger button
+*/
+@media (max-width: 570px) {
+
+    /*navigation is swapped into a column flexbox*/
+    .primary-navigation {
+        --underline-gap: 2rem;
+        /*take out of normal flow of the document*/
+        position: fixed;
+        z-index: 1000;
+        /*top, bottom, left, right, shorthand*/
+        inset: 0 0 0 30%;
+        list-style: none;
+        padding: min(20rem, 15vh) 2rem;
+        margin: 0;
+        flex-direction: column;
+        transform: translateX(100%);
+        transition: transform 500ms ease-in-out
+    }
+
+    /*we close the side bar if user has already opened it */
+    .primary-navigation[data-visible = "true"]{
+        transform: translateX(0);
+    }
+
+    /*display the nav hamburger icon*/
+    .mobile-nav-toggle {
+        display: block;
+        position: absolute;
+        z-index: 2000;
+        right: 1rem;
+       /* top: 2rem;*/
+        background: transparent;
+        background-image: url(./icons/hamburger.svg);
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 1.5rem;
+        aspect-ratio: 1;
+        border: 0;
+    }
+
+    /*hook onto variable change/user click for button and change icon see menus.js navToggle 
+        click event handler, aria-expanded variable changed in JS file during clicks
+    */
+    .mobile-nav-toggle[aria-expanded = "true"]{
+        background-image: url(./icons/close.svg);
+    }
+
+    .mobile-nav-toggle:focus-visible {
+        outline: 5px solid white;
+        outline-offset: 5px;
+    }
+
+}
+/*----------------------------------------------------------------------------------------------------------------25*/
+
+
+@media (min-width: 35em) {
+    .primary-navigation {
+        padding-inline: clamp(3rem, 7vw, 7rem);
+    }
+}
+
+@media (min-width: 35em) and (max-width: 44.999em) {
+    .primary-navigation a > span {
+        display: none;
+    }
+}
+
+
+
+
+
+/*header line */
+
+@media (min-width: 45em) {
+    
+    /*header line.*/
+     .primary-header::after {
+         content: '';
+         display: block;
+         position: relative;
+         height: 1px;
+         width: 40%;
+         margin-right: -2.5rem;
+         background: hsl( var(--clr-yellow));
+         order: 1;
+     }
+     
+    nav {
+        order: 2;
+    }
+    
+    .primary-navigation {
+        margin-block: 2rem;
+    }
+    
+   
+}
+/*----------------------------------------*/
+
+
+/*-----------------------------------------*/
+
+/*get rid of underline on ancor elements in nav*/
+.primary-navigation a {
+    text-decoration: none;
+}
+
+.primary-navigation a > span {
+    font-weight: 700;
+    /*give some spacing for the nav item numbers and titles*/
+    margin-right: .5em;
+}
+
+
+/*child combinator - all direct child elements of underline indicators class (list items)*/
+.underline-indicators > * {
+    /*make sure the cursor changes here*/
+    cursor: pointer;
+    padding: var(--underline-gap, 1rem) 0;
+    border: 0;
+    border-bottom: .2rem solid hsl( var(--clr-white) / 0 );
+}
+
+/*grey color on hover or focus on nav elements */
+.underline-indicators > *:hover,
+.underline-indicators > *:focus {
+    border-color: hsl( var(--clr-white) / .5);
+}
+
+/*all direct children with active class with aria selected gets a whiter background (active)
+for homepage the first nav element is active
+*/
+.underline-indicators > .active,
+.underline-indicators > [aria-selected="true"] {
+    /*make active element slightly brighter*/
+    color: hsl( var(--clr-white) / 1);
+    border-color: hsl( var(--clr-yellow) / 1); 
+}
+
+/*navigation*/
+
+
+
+
+
+
+
+

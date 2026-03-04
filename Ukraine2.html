@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+
+     <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Bellefair&family=Barlow:wght@400;700&display=swap"
+      rel="stylesheet">
+
+    <!--Custom CSS-->
+    <link rel="stylesheet" href="Ukraine2.css">
+    <!--defer loading until page has been loaded-->
+    <script src="menu.js" defer></script>
+  
+    <title>Homepage</title>
+</head>
+<body>
+     <header class="primary-header flex">
+    <!--::before is here, .primary-header::before psuedo element-->
+    <div style = "border: 2px solid limegreen;">
+      <img src="./assets/Flag_of_Ukraine.svg.png" alt="Ukrainian flag" class = "logo">
+    </div>
+
+    <!--aria controls for accessibility-->
+    <button class="mobile-nav-toggle" aria-controls="primary-navigation"><span class="sr-only" aria-expanded="false">Menu</span></button>
+    
+    <nav style = "border: 2px solid red;">
+        <ul data-visible = "false" class="primary-navigation underline-indicators flex">
+            <li class="active"><a class=" ff-sans-cond uppercase text-white letter-spacing-2" href="Ukraine2.html"><span aria-hidden="true">00</span>About</a>
+            <li><a class="ff-sans-cond uppercase text-white letter-spacing-2" href="Flood.html"><span aria-hidden="true">01</span>Flood</a>
+            <li><a class="ff-sans-cond uppercase text-white letter-spacing-2" href="Dealing.html"><span aria-hidden="true">02</span>Dealing</a>
+            <li><a class="ff-sans-cond uppercase text-white letter-spacing-2" href="Future.html"><span aria-hidden="true">03</span>Scale/Future</a>
+
+        </ul>
+    </nav>
+    <!--::after is here-->
+  
+  </header>
+
+
+<!--landmark for assistive technology, every page should have one main-->
+  <main class = "grid-container grid-container--home">
+
+   
+      <div class = "home-info-card">
+        <h1 class="text-accent fs-500 ff-sans-cond uppercase letter-spacing-1">Weapons of the war in
+          <span class="d-block home-span fs-700 ff-serif text-white">Ukraine</span>
+        </h1> 
+
+         
+        <img class = "home-info-card-coatofarms" src = "./assets/coat of arms.svg" alt = "ammunition boxes and magazines">
+      
+
+        <p class = "fs-300">
+          A 5 minute read on the proliferation of small arms in Ukraine 
+          during the Russo-Ukrainian war (2022-Present) 
+          from Donetsk, Kherson, Zaporizhzhia, and Luhansk
+          to the borders of central Europe. Discover where weapons are coming from and how theyre being used with a short 
+          exerpt on the future. 
+        </p>
+      </div>
+
+     
+   
+    <div class = "homepage-image">
+      <img src = "./assets/homePageImage.JPG" alt = "ak74s in Ukraine 2015">
+    </div>
+
+    <div class = "homepage-side-image">
+      <img src = "./assets/UkraineBackground.JPG">
+    </div>
+
+
+  </main>
+ 
+  
+
+</body>
+
+</html>

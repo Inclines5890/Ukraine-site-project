@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+
+     <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Bellefair&family=Barlow:wght@400;700&display=swap"
+      rel="stylesheet">
+
+    <!--Custom CSS-->
+    <link rel="stylesheet" href="Ukraine2.css">
+    <!--defer loading until page has been loaded-->
+    <script src="menu.js" defer></script>
+  
+    <title>Future</title>
+</head>
+<body>
+     <header class="primary-header flex">
+    <!--::before is here, .primary-header::before psuedo element-->
+    <div style = "border: 2px solid limegreen;">
+      <img src="./assets/Flag_of_Ukraine.svg.png" alt="Ukrainian flag" class = "logo">
+    </div>
+
+    <!--aria controls for accessibility-->
+    <button class="mobile-nav-toggle" aria-controls="primary-navigation"><span class="sr-only" aria-expanded="false">Menu</span></button>
+    
+    <nav style = "border: 2px solid red;">
+        <ul data-visible = "false" class="primary-navigation underline-indicators flex">
+            <li class="active"><a class=" ff-sans-cond uppercase text-white letter-spacing-2" href="Ukraine2.html"><span aria-hidden="true">00</span>About</a>
+            <li><a class="ff-sans-cond uppercase text-white letter-spacing-2" href="Flood.html"><span aria-hidden="true">01</span>Flood</a>
+            <li><a class="ff-sans-cond uppercase text-white letter-spacing-2" href="Dealing.html"><span aria-hidden="true">02</span>Dealing</a>
+            <li><a class="ff-sans-cond uppercase text-white letter-spacing-2" href="Future.html"><span aria-hidden="true">03</span>Scale/Future</a>
+
+        </ul>
+    </nav>
+    <!--::after is here-->
+  
+  </header>
+
+
+<!--landmark for assistive technology, every page should have one main-->
+<div class = "main-layout">
+<div class = "page-container">
+    <h1></h1>
+    <div class = "page-divider"></div>
+    <div>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deleniti culpa enim odit ratione itaque assumenda illo est amet, inventore magni, doloremque reprehenderit iste earum perferendis quis quia repellat beatae quae.
+        Obcaecati consequuntur perspiciatis reiciendis voluptas eligendi hic, nihil sapiente quisquam explicabo rerum pariatur praesentium? Tempora qui veniam repellat fugiat dicta eligendi et sapiente, eius repudiandae tempore nihil. Blanditiis, soluta autem?</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et dolore reiciendis reprehenderit, eligendi quos eum facere doloribus nulla adipisci est similique quia doloremque pariatur aperiam commodi ducimus unde aliquam. Adipisci?
+        Sed eum iure velit numquam magni labore consectetur eos adipisci corrupti rerum. Ipsa veniam numquam optio illo quae officiis. Tempora omnis aut aliquid nulla minus, enim fugit laboriosam pariatur placeat.
+        Eius sed amet consequuntur libero veniam, officia natus asperiores nostrum aperiam facilis soluta deleniti, placeat quos ducimus unde porro voluptates error? Amet est consequatur quidem aliquam repellat optio maiores voluptate.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis harum ex ipsum earum ut porro eligendi fugit hic, quos aliquid consectetur! Minima atque dolorum consequatur recusandae. Maxime laborum mollitia sapiente.</p>
+        
+        <div>
+            <img src = "assets/icons-pkm.JPG">
+        </div>
+
+
+        <div class = "page-flex-card">
+            <div>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Velit animi nesciunt mollitia reprehenderit? Dolorum repellat neque cumque, nesciunt laboriosam quis dolore ullam nostrum nemo reprehenderit placeat perferendis odit obcaecati quisquam?</div>
+            <div>
+                <img src = "./assets/collectionOfAssaultRifles.JPG">
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+  
+
+</body>
+
+</html>

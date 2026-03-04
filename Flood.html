@@ -1,0 +1,310 @@
+<!--font sizes: fs-700 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+
+     <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Bellefair&family=Barlow:wght@400;700&display=swap"
+      rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap" rel="stylesheet"> 
+
+    <!--Custom CSS-->
+    <link rel="stylesheet" href="Ukraine2.css">
+    <link rel="stylesheet" href="grid.css">
+    <!--defer loading until page has been loaded-->
+    <script src="menu.js" defer></script>
+  
+    <title>Flood</title>
+</head>
+<body class = "flood-body">
+
+     <header class="primary-header flex">
+    <!--::before is here, .primary-header::before psuedo element-->
+    <div style = "border: 2px solid limegreen;">
+      <img src="./assets/Flag_of_Ukraine.svg.png" alt="Ukrainian flag" class = "logo">
+    </div>
+
+    <!--aria controls for accessibility-->
+    <button class="mobile-nav-toggle" aria-controls="primary-navigation"><span class="sr-only" aria-expanded="false">Menu</span></button>
+    
+    <nav style = "border: 2px solid red;">
+        <ul data-visible = "false" class="primary-navigation underline-indicators flex">
+            <li class="active"><a class=" ff-sans-cond uppercase text-white letter-spacing-2" href="Ukraine2.html"><span aria-hidden="true">00</span>About</a>
+            <li><a class="ff-sans-cond uppercase text-white letter-spacing-2" href="Weapons.html"><span aria-hidden="true">01</span>Flood</a>
+            <li><a class="ff-sans-cond uppercase text-white letter-spacing-2" href="Dealing.html"><span aria-hidden="true">02</span>Dealing</a>
+            <li><a class="ff-sans-cond uppercase text-white letter-spacing-2" href="Future.html"><span aria-hidden="true">03</span>Scale/Future</a>
+
+        </ul>
+    </nav>
+    <!--::after is here-->
+  
+  </header>
+
+
+<!--landmark for assistive technology, every page should have one main-->
+  <main style = "overflow-x:hidden">
+
+    <!--intro div for this page-->
+    <div class = "grid-container .grid-container--floodUnique">
+      <h1 class = "numbered-title"><span aria-hidden="true">01</span>Flood</h1>
+
+       <!--remember buttons here have a background that needs removed-->
+      <div class="tab-list underline-indicators flex">
+          <button id = "sovietBtn" aria-selected="true" class="fp-50 uppercase text-accent bg-clear letter-spacing-2">Soviet Stockpiles</button>
+          <button id = "westerBtn" aria-selected="false" class="fp-50 uppercase text-accent bg-clear letter-spacing-2">Western Arms</button>
+          <button id = "trophyBtn" aria-selected="false" class="fp-50 uppercase text-accent bg-clear letter-spacing-2">Recovery/Trophies</button>
+      </div>
+
+      <img class = "floodImg" src = "./assets/floodImages/westernRifle.JPG" alt = "Ukrainian special forces">
+
+
+     
+      <!--Intro section for weapons flood -->
+      <div class = grid-wrapper>
+      <article class = "flexbox-inner-wrapper">
+
+          <h2 class="fp-600 uppercase ff-serif">Sources of Weapons</h2>
+
+          <p class = "fp-100">
+            Since the end of WW2 in Europe you cannot point to an event that reaches that level
+            of military hardware dispersion to the population until Russia's invasion of Ukraine in 2022. 
+            Though consalidated to Ukraine and the Eastern areas of Ukraine similar conditions can be 
+            found as those of historical conflicts on the continent. 
+          </p>
+
+          <p class = "fp-100">
+            Here we focus on the flood of small arms into and around Ukraine immediately following 
+            the invasion and full scale war that currently has reached its fourth year. 
+          </p>
+
+      </article>
+      </div>
+
+    </div>
+
+    <!--article for soviet stockpiles examples -->
+    <article>
+    <!--soviet stockpiles-->
+    <section class = "grid-container">
+    
+      <h1 id = "sovietBtn-dest" class = "page-header fp-600 fp-stocks-header" style = "font-family: JetBrains Mono;">Emptying of Soviet stocks</h1>
+
+      <img class = "fp-stocks-img" src = "./assets/Flag_of_the_Ukrainian_Soviet_Socialist_Republic_(1949–1991).svg.png" alt = "Ukrainian Soviet Flag"> 
+      <p class = "fp-100 fp-stocks-card" style = "font-family: JetBrains Mono">
+        Most of Ukraines small arms were supplied ironically by the Soviets during the time of the Soviet Union where 
+        a different political climate was active and Ukraine was known as an SSR (Soviet Socialist Republic). Inherited
+        stockpiles of small arms built over the span of decades during the cold war were heavily relied on by Ukraine during the very early days
+        of the war. Widely accepted figures of "hundreds of thousands" in a collection of ak74s, akms, rpk74s, PKMs and really any soviet designed 
+        weapon produced after ww2 give a sense of size of these stockpiles that subsequently also housed ammunition.
+      </p>
+
+    </section>
+
+    <!--first type of section grid layout, paragraph two images below, and footer-->
+    <section class = "grid-container">
+    
+      <img class = "side-image" src = "./assets/floodImages/akRiflesUkraineArmy2025.JPG">
+      <p class = "image-footer-side">Factory new Akm and ak74 from Ukrainian stocks 2025</p>
+      <img class = "side-image" src = "./assets/floodImages/zaporizhzhiaRussianCaptures.jfif">
+      <img  src = "./assets/floodImages/capturesak74sByrussianForcesZaporizhzhia2022.jfif">
+      <p class = "type1-footer">Weapons depot of rpk74s, akms, and typical ak74s captured by Russian troops in <a class = "footer-ancor" href = "https://www.google.com/maps/place/Zaporizhia+Oblast,+Ukraine/@47.1965591,34.3729605,346972m/data=!3m2!1e3!4b1!4m6!3m5!1s0x40dc67152c234fd1:
+        0xe1878ebf93796a8c!8m2!3d47.8388!4d35.139567!16zL20vMDJoODdx?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D">Zaporizhzhia</a> 2022</p>
+    
+      <img class = "side-image" src = "./assets/floodImages/ukraineDepotCapture.JPG">
+      <img src = "./assets/floodImages/ukraineDepot-2Capture.JPG">
+      <p class = "type1-footer">Ukrainian depot captured by Russian forces at an "undisclosed location" including older ak74s, "plum" ak74s (newer version with plastic furniture), Dragunov rifles and a modern Ukrainian made Ar10 rifle</p>
+    
+    
+    </section>
+
+
+
+
+
+<!--
+    <section class = "grid-container grid-type3">
+    
+      <img class = "type2-img-first-flood" src = "./assets/floodImages/ukraine33.JPG" alt = "soviet weaponry being issued to Ukrainians">
+      <p class = "type2-footer">Soviet/Russian ak74s, Rpgs, and Dragunov rifles being issued in early 2022</p>
+    
+    </section>
+
+  -->
+
+
+    <section class = "grid-container">
+
+      <img class = "general-gridImg-left" src = "./assets/floodImages/74.JPG" alt = "Soviet ak74u issued to resident of Ukraine">
+      
+      
+      <img class = "grid-img-right" src = "./assets/floodImages/ak74U_sep20244thTankBrigade.JPG">
+      <img class = "general-gridImg-left" src = "./assets/floodImages/krink74-2.JPG">
+      
+    
+      <p class = "info-right">Some Ak-74us used by a Ukrainian civilian (territorial defense), a tank brigade in 2024, and special forces in 2025. 
+      Note production of these stopped in 1993 making these rifles more than 30 years old.  </p>
+   
+      
+      <img class = "general-gridImg-left" src = "./assets/floodImages/modifiedAk74UkVolunteerDetachment2025.JPG">
+      <img class = "grid-img-right" src = "./assets/floodImages/heavilymodifiedak7.JPG">
+      <img class = "general-gridSpan" src = "./assets/floodImages/modifiedak74Capture.JPG">
+      
+      <p class = "general-gridSpan">Ukrainian rifles if individuals are able are forced into the 2020s with modifications like side rails, modern optics, flashlights, lazer devices, and rails.
+        It is not uncommon for soldiers to purchase additional equipment with their own money or through donations which is why cheaper options like Holoson optics
+        from China (see top images) are common.  
+      </p>
+      
+      <img class = "general-gridSpan" src = "./assets/floodImages/ak74Background.JPG">
+      <img class = "general-gridImg-left" src = "./assets/floodImages/typicalak74s.JPG">
+
+      <p class = "general-gridImg-right">However, for your typical fighter (especially people that have problems with their government i.e convicts) stock rifles with minor 
+        modifications make up the vast majority of rifles being used on both the Russian and Ukranian side
+        which for most situations and for the average fighter is sufficient. The combination of older weapons and equipment supply problems for more modern equipment on both sides is 
+        why utilizing captured equipment is extremely common for Russia and Ukraine which later sections on this page cover (see trophy section)  
+      
+      </p>
+      
+    </section>
+    
+  
+  </article>
+
+  <article>
+
+
+    <!--western arms intro section-->
+    <section class = "grid-container">
+      <h1 class = "general-gridImg-left page-header" id = "westernArms-dest">Western Weapons</h1>
+      <img class = "general-gridSpan" src = "./assets/floodImages/danielDefenseLarge.JPG" alt = "Daniel defense rifle being used by Ukranian spec ops"> 
+      <p class = "general-gridImg-left">As a response to the invasion by Russian forces western countries began providing aid packages to Ukraine some of which was integral and vital to 
+        in repelling the initial invasion of enemy forces. Specifically sophisticated and potent anti armor weapons including Javelins and At4s used to combat
+        large columns of armor that spearheaded the initial invasion. Included in these shipments and ones after included supplies of small arms from Europe and
+        US which had plenty of weapons available. Years later into the war the most useful equipment for the country moved to anti air missile systems after Ukraine
+        had more than enough small arms to equip its personel. 
+      </p>
+      <img class = "general-gridImg-right" src = "./assets/floodImages/m4a1-6.JPG" alt = "m4 carbine used by Ukrainian forces"> 
+      <img class = "general-gridImg-left" src = "./assets/floodImages/at4.jpg" alt = "m4 carbine used by Ukrainian forces">
+      <img class = "general-gridImg-right" src = "./assets/floodImages/westernRockets.jpg" alt = "m4 carbine used by Ukrainian forces">
+    </section>
+    </section>
+
+
+    <div class = "grid-container">
+    <div class="parent">
+      <img class="general val1" src="assets/floodImages/m4a1-4.JPG" />
+      <img class="general val2" src="assets/floodImages/m4a1-5.JPG" />
+      <img class="general val3" src="assets/floodImages/ddm4.JPG" />
+      <img class="general val4" src="assets/floodImages/m4a1sso-3.JPG" />
+      <img class="general val5" src="assets/floodImages/m4CarbinesUkraine.JPG" />
+      <img class="general val6" src="assets/floodImages/m4a1sso-2.JPG" />
+      <img class="general val7" src="assets/floodImages/danielDefense.JPG" />
+      <img class="general val8" src="assets/floodImages/m4CarbinesUkraine.JPG" />
+      <img class="general val9" src="assets/floodImages/ddm4-2.JPG" />
+    </div>
+    </div>
+  </article>
+
+  <!--trophies and captured equipment-->
+  <section class = "grid-container">
+      <h1 class = "general-gridImg-left page-header" id = "westernArms-dest">Captured Weapons</h1>
+      <p class = "general-gridSpan">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem error, repellat quaerat commodi magni vitae, praesentium temporibus doloribus consequatur reprehenderit optio. Quos, est impedit nostrum veritatis inventore nulla. Nihil, voluptas.
+      Qui illo veniam beatae laborum impedit nulla vero nesciunt, fuga, ullam, sint quam similique excepturi consequuntur cum magni voluptatum rerum laboriosam? Minima ipsum rerum quibusdam ab ea laboriosam esse ut!
+      Esse vero facilis illo ut sapiente ex explicabo et neque assumenda! Consectetur quae quaerat unde placeat vero est facere cum officia. Facilis exercitationem veritatis natus itaque cumque repellendus a accusamus!</p>
+      <img class = "general-gridImg-left" src = "./assets/floodImages/capturedWeaponsWagner.JPG" alt = "western equipment captured by Wagner"> 
+      
+      <div class = "flex flex-column">
+        <img class = "general-gridImg-right general-justify-top" src = "./assets/floodImages/capturedak12Zaporizhzhia.JPG" alt = "ak12s taken as trophies by Ukrainian soldiers"> 
+        <p class = "general-gridImg-right general-gridImg-right">Western weapons captured by Wagner (Russian mercenary group) and Russian Ak12s recovered and being used by Ukranian forces</p>
+      </div>
+      
+       
+            
+       
+      
+  </section>
+
+  <!--captured weapon examples -->
+  <section class = "grid-container">
+    <img class = "general-gridImg-left" src = "./assets/floodImages/capturedak74sKharkiv2024.JPG" alt = "ak74s collected in Kharkiv in 2024"> 
+    <div class = "flex flex-column general-gridImg-right">
+      <img src = "./assets/floodImages/ak12-2.JPG" alt = "ak12s taken as trophies by Ukrainian soldiers"> 
+      <img src = "./assets/floodImages/ak12-1.JPG" alt = "ak12s taken as trophies by Ukrainian soldiers"> 
+      <p>Ak74s recoverd by Ukrainian forces in Kharkiv 2024 and Ak12s taken as trophies from Russian forces. Note the US made Eotech on one of the recovered rifles.</p>
+    </div>
+
+    <div class = "flex flex-column general-gridImg-left">
+      <img class = "general-gridImg-left" src = "./assets/floodImages/ak12-3.JPG" alt = "ak74s collected in Kharkiv in 2024">
+      <p class = "general-gridImg-left">Ak12s and Russian passports captured by Ukraine</p>
+    </div>
+    <img src = "./assets/floodImages/ak12-passports.JPG" alt = "ak74s collected in Kharkiv in 2024">
+
+    <img class ="general-gridImg-left" src = "./assets/floodImages/ak12-4.JPG" alt = "ak74s collected in Kharkiv in 2024">
+    <img src = "./assets/floodImages/ak12Trench-2.JPG" alt = "ak74s collected in Kharkiv in 2024">
+
+    <img class ="general-gridImg-left" src = "./assets/floodImages/ak12BelgorodRussia2024.JPG" alt = "ak74s collected in Kharkiv in 2024">
+    <img src = "./assets/floodImages/ak12sCaptured.JPG" alt = "ak74s collected in Kharkiv in 2024">
+
+    <img class ="general-gridImg-left" src = "./assets/floodImages/ak12Valgear.JPG" alt = "ak74s collected in Kharkiv in 2024">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis aliquid sint aut exercitationem tenetur adipisci? Sunt molestiae, at recusandae non delectus hic repudiandae rem! Inventore asperiores illum aliquid maiores excepturi!
+    Eligendi vero optio libero officia animi, aperiam nam quia recusandae? Autem ab ea minima debitis! Nobis commodi deleniti illum quibusdam! Illum voluptatum aspernatur nemo ut hic repellat, perferendis vitae fugit?</p>
+    
+
+    <div class = "flex flex-column general-gridImg-left">
+      <img  src = "./assets/floodImages/ssoCapture.JPG" alt = "ak74s collected in Kharkiv in 2024">
+      <img  src = "./assets/floodImages/UkraineCaputres.JPG" alt = "ak74s collected in Kharkiv in 2024">
+    </div>
+    
+
+     <div class = "flex flex-column general-gridImg-right">
+      <img  src = "./assets/floodImages/capturedak12ZaporizhzhiaOblast2023.JPG" alt = "ak74s collected in Kharkiv in 2024">
+      <p>Battle damages ak74s and documents, Pkm machine gun, rpg, Ak12 with grenade launcher taken as trophies 
+        by Ukraine aswell as captured Ak12s in Zaporizhzhia Oblast 2023</p>
+    </div>
+
+    <div class = "flex flex-column general-gridImg-left">
+      <img class = "general-gridImg-left" src = "./assets/floodImages/asValCapturedByUkraineAirAssaultForces2022.JPG" alt = "ak74s collected in Kharkiv in 2024">
+      <img class = "general-gridImg-left" src = "./assets/floodImages/asValCaptureSpecialForces.JPG" alt = "ak74s collected in Kharkiv in 2024">
+    </div>
+
+    <div class = "flex flex-column general-gridImg-right">
+      <img  src = "./assets/floodImages/heavilymodifiedSpecialForcesak74CapturedByUkraine.JPG" alt = "ak74s collected in Kharkiv in 2024">
+      <p>Even more obscure weaponry can be found in the hands of Ukranian forces including As Val submachine guns very rare outside of Russia and 
+        equipment from extremely well equipped Russian special forces including heavily modified rifles not typical of regular infantry. 
+      </p>
+    </div>
+
+    <p class = "general-gridSpan">The capturing of equipment and trophy taking is extremely prevelant in this conflict as can be seen and of course this goes both
+      ways with Russian forces also capturing equipment of the Ukranian armed forces. 
+    </p>
+
+    <img class = "general-gridImg-left" src = "./assets/floodImages/RussianCaptures.JPG"  alt = "k74s collected in Kharkiv in 2024">
+      <img class = "general-gridImg-right" src = "./assets/floodImages/scarTrophyRussianCapture.JPG" alt = "ak74s collected in Kharkiv in 2024">
+
+
+  </section>
+
+  
+
+
+   
+
+
+  
+
+
+    
+
+   
+  </main>
+ 
+
+</body>
+
+</html>
